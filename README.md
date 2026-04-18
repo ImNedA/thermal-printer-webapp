@@ -8,9 +8,9 @@ A Flask based web app that lets users send text and images to a reciept printer.
 - Integrated with CUPS
 
 ## Setup
-git clone <repo>
-pip install -r requirements.txt
-cp .env.example .env
-python server.py
+- git clone <repo>
+- pip install -r requirements.txt
+- cp .env.example .env
+- python server.py
 
 Send feedback or questions: ned.arnold.303@gmail.com
